@@ -59,4 +59,9 @@ Outside of work I write about Go runtime internals, distributed systems, and obs
 ### 📝 Latest Blog Posts
 
 <!-- BLOG-POST-LIST:START -->
+- [Another PR to OSS merged 🥹 - CockroachDB](https://ikristina.github.io/blog/cockroachdb_pr)
+- [MVCC in MongoDB with WiredTiger](https://ikristina.github.io/blog/mvcc-mongodb-wiredtiger)
+- [Adding Native Retry Logic to gofalcon](https://ikristina.github.io/blog/gofalcon-retry-contribution)
+- [How MVCC Works and Why Databases Use It](https://ikristina.github.io/blog/mvcc)
+- [Write-Ahead Logging and Database Durability](https://ikristina.github.io/blog/write-ahead-logging)
 <!-- BLOG-POST-LIST:END -->
