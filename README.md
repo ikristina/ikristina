@@ -43,9 +43,9 @@ Outside of work I write about Go runtime internals, distributed systems, and obs
 ### 📝 Latest Blog Posts
 
 <!-- BLOG-POST-LIST:START -->
+- [Why &quot;to avoid&quot; Found the Georgian Alphabet: RAG and Vector Indexes](https://ikristina.github.io/blog/rag-vector-indexes-georgian-alphabet)
 - [Building an MCP Server for Anki](https://ikristina.github.io/blog/anki-mcp-server)
 - [Caching Strategies: Architecture, Failure Modes, and Initialization](https://ikristina.github.io/blog/caching-strategies)
 - [Another PR to OSS merged 🥹 - CockroachDB](https://ikristina.github.io/blog/cockroachdb_pr)
 - [MVCC in MongoDB with WiredTiger](https://ikristina.github.io/blog/mvcc-mongodb-wiredtiger)
-- [Adding Native Retry Logic to gofalcon](https://ikristina.github.io/blog/gofalcon-retry-contribution)
 <!-- BLOG-POST-LIST:END -->
